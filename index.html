@@ -13,20 +13,20 @@
 <div class="hero"><h1>ULTIMATE SETUP CHECKLIST</h1><div class="sub">Gaming • IT • Streaming · цены в CZK · нажми на товар, чтобы открыть магазин</div></div>
 <div class="stats"><div class="stat"><b id="remaining">0</b><span>ОСТАЛОСЬ</span></div><div class="stat"><b id="owned">0</b><span>КУПЛЕНО</span></div><div class="stat"><b id="cost">0 Kč</b><span>ОСТАЛОСЬ НА СЕТАП</span></div></div>
 <div id="list"></div><div style="text-align:center"><button class="reset" onclick="resetAll()">Сбросить статусы</button></div>
-<div class="footer">Цены ориентировочные. Перед покупкой проверь наличие, доставку и финальную цену.</div>
+<div class="footer">Цены ориентировочные, проверены 10.12.2026 по чешским магазинам и агрегаторам. Перед покупкой проверь наличие, доставку и финальную цену.</div>
 </div>
 <script>
 const items=[
 ["🖥 ИГРОВОЙ ПК","Процессор","AMD Ryzen 7 9800X3D",9990,"https://www.heureka.cz/?h%5Bfraze%5D=AMD+Ryzen+7+9800X3D"],
-["🖥 ИГРОВОЙ ПК","Видеокарта","MSI RTX 5070 Ti 16G Gaming Trio White",25600,"https://www.heureka.cz/?h%5Bfraze%5D=MSI+GeForce+RTX+5070+Ti+16G+GAMING+TRIO+OC+WHITE"],
-["🖥 ИГРОВОЙ ПК","Материнская плата","Gigabyte X870E AORUS PRO X3D ICE",8845,"https://www.heureka.cz/?h%5Bfraze%5D=gigabyte+x870e+aorus+pro+x3d+ice"],
-["🖥 ИГРОВОЙ ПК","СВО","Arctic Liquid Freezer III 360 A-RGB White",2989,"https://www.heureka.cz/?h%5Bfraze%5D=Arctic+Liquid+Freezer+III+360+A-RGB+White"],
-["🖥 ИГРОВОЙ ПК","Корпус","Lian Li O11 Dynamic EVO XL Black",5679,"https://www.heureka.cz/?h%5Bfraze%5D=Lian+Li+O11+Dynamic+EVO+XL+Black"],
-["🖥 ИГРОВОЙ ПК","Вентиляторы","Lian Li UNI FAN TL LCD 120 White (3-pack)",3630,"https://www.heureka.cz/?h%5Bfraze%5D=Lian+Li+UNI+FAN+TL+LCD+120+White+3+ks"],
-["🖥 ИГРОВОЙ ПК","Оперативная память","32GB DDR5 6000MHz CL30 White",11490,"https://www.heureka.cz/?h%5Bfraze%5D=32GB+DDR5+6000+CL30+White"],
-["🖥 ИГРОВОЙ ПК","SSD (Система)","Samsung 990 Pro 1TB",5999,"https://www.heureka.cz/?h%5Bfraze%5D=Samsung+990+Pro+1TB"],
-["🖥 ИГРОВОЙ ПК","SSD (Игры)","Kingston KC3000 2TB",8299,"https://www.heureka.cz/?h%5Bfraze%5D=Kingston+KC3000+2TB"],
-["🖥 ИГРОВОЙ ПК","Блок питания","Seasonic FOCUS GX-1000 White ATX 3.1",3761,"https://zdroje.heureka.cz/seasonic-focus-gx-1000-atx-3-2024-1000w-focus-gx-1000-v4-white/"],
+["🖥 ИГРОВОЙ ПК","Видеокарта","MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC (Black)",38529,"https://www.heureka.cz/?h%5Bfraze%5D=MSI+GeForce+RTX+5070+Ti+16G+VENTUS+3X+OC"],
+["🖥 ИГРОВОЙ ПК","Материнская плата","Gigabyte X870E AORUS PRO X3D (Black)",9689,"https://www.heureka.cz/?h%5Bfraze%5D=Gigabyte+X870E+AORUS+PRO+X3D"],
+["🖥 ИГРОВОЙ ПК","СВО","ARCTIC Liquid Freezer III Pro 360 A-RGB Black",2499,"https://www.heureka.cz/?h%5Bfraze%5D=ARCTIC+Liquid+Freezer+III+Pro+360+Black"],
+["🖥 ИГРОВОЙ ПК","Корпус","Lian Li O11 Dynamic EVO XL Black",5797,"https://www.heureka.cz/?h%5Bfraze%5D=Lian+Li+O11+Dynamic+EVO+XL+Black"],
+["🖥 ИГРОВОЙ ПК","Вентиляторы","Lian Li UNI FAN TL Wireless LCD 120 Black (3-pack)",4618,"https://www.heureka.cz/?h%5Bfraze%5D=Lian+Li+UNI+FAN+TL+Wireless+LCD+120+Black+3ks"],
+["🖥 ИГРОВОЙ ПК","Оперативная память","Kingston FURY Beast 32GB DDR5 6000MHz CL30 EXPO Black",16490,"https://www.heureka.cz/?h%5Bfraze%5D=Kingston+FURY+Beast+32GB+DDR5+6000+CL30+Black+EXPO"],
+["🖥 ИГРОВОЙ ПК","SSD (Система)","Samsung 990 PRO 1TB",5399,"https://www.heureka.cz/?h%5Bfraze%5D=Samsung+990+PRO+1TB+MZ-V9P1T0BW"],
+["🖥 ИГРОВОЙ ПК","SSD (Игры)","Kingston KC3000 2TB",8789,"https://www.heureka.cz/?h%5Bfraze%5D=Kingston+KC3000+2TB"],
+["🖥 ИГРОВОЙ ПК","Блок питания","Seasonic FOCUS GX-1000 ATX 3.1 1000W (Black)",4724,"https://www.heureka.cz/?h%5Bfraze%5D=Seasonic+FOCUS+GX-1000+ATX+3.1"],
 ["🖥 МОНИТОР","Монитор","ASUS ROG Swift OLED PG27AQDP (26.5 / QHD / 480 Hz)",18890,"https://www.asus.com/displays-desktops/monitors/rog-republic-of-gamers/rog-swift-oled-pg27aqdp/"],
 ["🎧 АУДИО И ЗВУК","Наушники","Beyerdynamic DT 900 Pro X",5479,"https://www.heureka.cz/?h%5Bfraze%5D=Beyerdynamic+DT+900+Pro+X"],
 ["🎧 АУДИО И ЗВУК","Микрофон","Shure MV7X (XLR)",4160,"https://www.heureka.cz/?h%5Bfraze%5D=Shure+MV7X"],
@@ -41,4 +41,5 @@ const items=[
 const key="ultimateSetupChecklist_v2";let saved=JSON.parse(localStorage.getItem(key)||"{}");const money=n=>n?"≈ "+n.toLocaleString("cs-CZ")+" Kč":"—";
 function render(){const list=document.getElementById("list");list.innerHTML="";let cat="";items.forEach((x,i)=>{if(x[0]!==cat){cat=x[0];let h=document.createElement("div");h.className="category";h.textContent=cat;list.appendChild(h)}let done=i===17||!!saved[i];let e=document.createElement("div");e.className="item"+(done?" done":"");e.innerHTML='<button class="check">'+(done?"✓":"")+'</button><div class="info"><div class="component">'+x[1]+'</div><a class="name" href="'+x[4]+'" target="_blank" rel="noopener">'+x[2]+'</a></div><div class="price '+(x[3]?"":"unknown")+'">'+money(x[3])+'</div>';e.querySelector(".check").onclick=()=>{if(i!==17){saved[i]=!done;localStorage.setItem(key,JSON.stringify(saved));render()}};list.appendChild(e)});let active=items.filter((x,i)=>i!==17&&!saved[i]);let done=items.filter((x,i)=>i===17||saved[i]);document.getElementById("remaining").textContent=active.length;document.getElementById("owned").textContent=done.length;document.getElementById("cost").textContent=money(active.reduce((s,x)=>s+x[3],0))}
 function resetAll(){saved={};localStorage.removeItem(key);render()}render();
-</script></body></html>
+</script></body>
+</html>
